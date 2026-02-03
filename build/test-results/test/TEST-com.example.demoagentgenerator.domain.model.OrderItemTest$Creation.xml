@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="creation" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-02-03T13:10:35" hostname="RubenS" time="0.024">
+  <properties/>
+  <testcase name="quantityZeroThrowsInvalidItemException()" classname="com.example.demoagentgenerator.domain.model.OrderItemTest$Creation" time="0.005"/>
+  <testcase name="zeroUnitPriceIsAllowed()" classname="com.example.demoagentgenerator.domain.model.OrderItemTest$Creation" time="0.001"/>
+  <testcase name="createsWithPositiveQuantityAndNonNegativePrice()" classname="com.example.demoagentgenerator.domain.model.OrderItemTest$Creation" time="0.001"/>
+  <testcase name="negativeUnitPriceThrowsInvalidItemException()" classname="com.example.demoagentgenerator.domain.model.OrderItemTest$Creation" time="0.002"/>
+  <testcase name="quantityNegativeThrowsInvalidItemException()" classname="com.example.demoagentgenerator.domain.model.OrderItemTest$Creation" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

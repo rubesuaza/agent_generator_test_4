@@ -1,0 +1,21 @@
+{
+  "status": "complete",
+  "structure_compliance": {
+    "score": 100,
+    "missing_files": []
+  },
+  "domain_compliance": {
+    "score": 100,
+    "missing_entities": [],
+    "notes": "Order (OrderId, status, createdAt, items, customerId, totalAmount), OrderItem (productId, quantity, unitPrice), Money (amount, currency, add/subtract/multiply), Address (street, city, zipCode, country) y OrderStatus (PENDING, PAID, SHIPPED, DELIVERED, CANCELLED) coinciden con domain_definition.md. Invariantes implementadas: mínimo un ítem, total = suma de líneas, PAID solo si total >= 10 USD, cancel/ship según estado."
+  },
+  "test_results": {
+    "command_executed": "./gradlew test",
+    "passed": true,
+    "total_tests": 28,
+    "failures": 0,
+    "output_summary": "BUILD SUCCESSFUL. Tests: DemoAgentGeneratorApplicationTests (1), OrderTest (9), OrderItemTest (6), MoneyTest (7), AddressTest (2), InMemoryOrderRepositoryContractTest (3)."
+  },
+  "gaps": [],
+  "next_recommended_action": "git_operations"
+}
