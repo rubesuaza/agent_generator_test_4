@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="OrderRepository contract" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-02-03T13:10:35" hostname="RubenS" time="0.075">
+  <properties/>
+  <testcase name="save_updates_existing_order_by_id()" classname="com.example.demoagentgenerator.infrastructure.adapters.out.InMemoryOrderRepositoryContractTest" time="0.069"/>
+  <testcase name="save_persists_order_and_findById_returns_it()" classname="com.example.demoagentgenerator.infrastructure.adapters.out.InMemoryOrderRepositoryContractTest" time="0.002"/>
+  <testcase name="findById_returns_empty_when_order_does_not_exist()" classname="com.example.demoagentgenerator.infrastructure.adapters.out.InMemoryOrderRepositoryContractTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
